@@ -1,0 +1,9 @@
+# files created while running the programs
+diceHistory.txt
+notes.txt
+
+# mac system file
+.DS_Store
+
+# not used in this assignment but keeping it just in case
+node_modules/
